@@ -1,0 +1,6 @@
+node_modules/
+dist/
+public/moteur/
+public/ocr/
+public/licences.txt
+public/source.zip

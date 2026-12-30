@@ -1,0 +1,32 @@
+{
+  "name": "retouche-pdf",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "node scripts/make-sample.mjs && node scripts/prepare.mjs && vite build",
+    "dev": "vite",
+    "preview": "vite preview --port 4173 --host 127.0.0.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "AGPL-3.0-or-later",
+  "dependencies": {
+    "@cantoo/fontkit": "^2.0.12",
+    "@cantoo/pdf-lib": "^2.11.1",
+    "@fontsource-variable/hanken-grotesk": "^6.0.1",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "@tesseract.js-data/fra": "^1.0.0",
+    "fflate": "^0.8.4",
+    "lucide-preact": "^1.97.0",
+    "mupdf": "^1.28.6",
+    "preact": "^11.3.0",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "vite": "^8.4.6"
+  },
+  "type": "module"
+}
